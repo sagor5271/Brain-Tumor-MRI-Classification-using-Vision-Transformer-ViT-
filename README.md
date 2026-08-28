@@ -34,7 +34,9 @@ data/
 
 **Sample training batch:**
 
-![Sample Training Batch](results/sample_training_batch.png)
+
+<img width="1489" height="296" alt="sample_training_batch" src="https://github.com/user-attachments/assets/d406b8b3-d4a4-4121-a354-6b32193affae" />
+
 
 ## 🧠 Methodology
 
@@ -47,13 +49,17 @@ data/
 
 ### Training Curves
 
-![Loss and Accuracy per Epoch](results/loss_accuracy_curves.png)
+
+<img width="1189" height="390" alt="loss_accuracy_curves" src="https://github.com/user-attachments/assets/f4d35cc3-8662-4a21-9868-d84af6d0e1fe" />
+
 
 The model converges quickly, reaching **98.8%+ train accuracy** by epoch 3 and **99.2% test accuracy** by epoch 5, with test loss stabilizing around 0.035 — indicating minimal overfitting.
 
 ### Confusion Matrix
 
-![Confusion Matrix](results/confusion_matrix.png)
+
+<img width="477" height="390" alt="confusion_matrix" src="https://github.com/user-attachments/assets/e3143950-da87-47a1-b8a7-4f9c315e3790" />
+
 
 | Class | Precision | Recall | F1-Score | Support |
 |---|---|---|---|---|
@@ -65,7 +71,9 @@ The model converges quickly, reaching **98.8%+ train accuracy** by epoch 3 and *
 
 ### Sample Prediction
 
-![Sample Prediction](results/sample_prediction.png)
+
+<img width="389" height="411" alt="sample_prediction" src="https://github.com/user-attachments/assets/28163e35-3c8d-48f2-a5d8-b6d17d9a18d8" />
+
 
 ## 🛠️ Tech Stack
 
