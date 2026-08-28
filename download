@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data / model artifacts (large files — regenerate via src/train.py; keep repo lightweight)
+data/
+models/*.pth
+models/class_names.json
+results/training_history.json
+
+# Note: the reference result images (confusion_matrix.png, loss_accuracy_curves.png,
+# sample_training_batch.png, sample_prediction.png) in results/ are kept tracked
+# so they render directly in the README on GitHub.
+
+# IDE
+.vscode/
+.idea/
