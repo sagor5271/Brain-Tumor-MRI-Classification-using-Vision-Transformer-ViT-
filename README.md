@@ -67,7 +67,7 @@ The model converges quickly, reaching **98.8%+ train accuracy** by epoch 3 and *
 | Meningioma | 0.990 | 0.993 | 0.992 | 306 |
 | No Tumor | 1.000 | 1.000 | 1.000 | 140 |
 | Pituitary | 0.987 | 0.997 | 0.992 | 300 |
-| **Overall Accuracy** | | | **99.2%** | 1000 |
+| **Overall Accuracy** |99.32 | 99.25| **99.2%** | 1000 |
 
 ### Sample Prediction
 
